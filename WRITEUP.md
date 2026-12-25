@@ -36,8 +36,8 @@ by **solution structure before solving them** — no answers needed, yet.
 Three structures only:
 
 - **A — Part + Part = Whole**
-- **B — Equal Groups**
-- **C — Split Equally**
+- **B — Equal Groups (Find Total)**
+- **C — Split Total (Division)**
 
 ### Stage 1 — Blind Sort (6 cards)
 
@@ -81,15 +81,14 @@ X-Ray and Reskin prove the same claim from opposite directions:
 
 Reskin is implemented as **curated isomorphic story skins paired with
 a parameterized SVG skeleton renderer** — hand-written complete
-sentences (marbles → muffins → fuel cells) with the numbers and the
+sentences (marbles → fuel cells → muffins) with the numbers and the
 skeleton fixed, so the 4-groups × 6-dots diagram (24 dots) does not
 move when the story changes. The final solve can also be reskinned,
-and the answer stays 24. Do not describe this as a procedural template
-grammar: the implementation is curated skins + a parameterized SVG
-renderer, and the write-up says exactly that.
+and the answer stays 24.
 
 The Stage 3 skeleton legend is schematic — "Part A / Part B",
-"Groups × Each", "Total ÷ Groups", labelled *schematic — not to scale* —
+"Groups × Each", "Total" with a dashed split, labelled
+*schematic — not to scale* —
 so no countable box or dot can be mistaken for the problem's numbers.
 
 ## Evaluation — the Transfer Card (not just a score)
@@ -98,7 +97,7 @@ The report is a map of how the learner *sees* problems, not a score
 for right answers:
 
 - **Keyword-Bait Resistance** — did the learner separate the
-  look-alike twins? (before → after)
+  look-alike twins in Stage 1?
 - **Hinge Precision** — clicks needed to find both hinge words
   (ideal: 2)
 - **Blind Sort → Skeleton Match** — accuracy before vs after, on
@@ -115,7 +114,7 @@ another route starts fresh instead of being stuck in a saved state.
 
 - Single static HTML file. No backend, no account, no login,
   no API key, no runtime AI, no cost to run.
-- Automated test included: `app/tests/logic.test.mjs`
+- Automated test included: `tests/logic.test.mjs`
   (`node tests/logic.test.mjs`) — 4 cases: perfect score, perfect
   under group-label permutation (label-free set-equivalence scoring),
   trap pair in one group (0.83), everything in one group (0.33).
@@ -127,10 +126,8 @@ another route starts fresh instead of being stuck in a saved state.
   320px): perfect / all-wrong / partial routes all reach the report;
   hinge gate, X-Ray, Reskin lock/unlock, bait-card scoring in both
   directions, and JSON download all verified.
-- Known open items at v1.3 (not hidden): at 320px the Stage 2 Reskin
-  diagram clips its 4th group (the SVG has no viewBox yet), and the
-  first load logs one favicon 404. Both are few-line fixes, pending
-  approval before publication.
+- Verified again on the live public URL after publication: perfect
+  route, X-Ray, Reskin and report all work end to end.
 
 ## Built with
 
